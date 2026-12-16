@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Hammad Gul <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=C8BE25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;MERN+Stack+Developer;React+js+Developer" alt="Typing Effect" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=C8BE25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;MERN+Stack+Developer;React+js+Developer;Software+Engineer" alt="Typing Effect" />
 </p>
 
 ---
@@ -10,7 +10,7 @@
 
 <img align="right" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGNwcGpyZHFxeXB3d2toemRjanhzdTF3aTFiOGo5c25ocWR2eDVpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" width="380px">
 
-I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** from **Pakistan**, focused on building **scalable, real-world web applications** using modern technologies.
+I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** from **Pakistan**, focused on building **scalable, real-world web applications** using modern technologies like **Next.js, TypeScript and PostgreSQL**.
 
 🎓 **Education**
 - **BS Computer Engineering — UET Peshawar**
@@ -18,26 +18,28 @@ I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** fro
 🎯 **Career Focus**
 - Full-stack web applications
 - Clean UI & reusable components
-- Performance & scalability
+- Secure authentication & performance
 - AI integration in web applications
 
 🤝 **Open for**
 - Full-time / Internship roles
 - Freelance & remote projects
 
-📧 **Email:** hammadgul140413@gmail.com
+📧 **Email:** hammadgul140413@gmail.com</br>
+🌐 **Portfolio:** [hammadgul-dev.github.io/portfolio](https://hammadgul-dev.github.io/portfolio/)
 
 ---
 
 ## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="30px"> What I Can Do
 
-- 🖥️ Build responsive UIs with **React, Tailwind CSS & Vanilla CSS**
-- ⚙️ Develop scalable REST APIs using **Node.js & Express**
-- 🔗 Deliver full-cycle **MERN Stack** applications
-- 🗄️ Design & optimize databases with **MongoDB & PostgreSQL**
-- 🐳 Deploy and manage apps using **Docker & AWS**
+- 🖥️ Build responsive UIs with **React, Next.js, Tailwind CSS & Framer Motion**
+- ⚙️ Develop scalable REST APIs using **Node.js, Express & Next.js Route Handlers**
+- 🔗 Deliver full-cycle **MERN Stack** and **Next.js** applications
+- 🗄️ Design & optimize databases with **MongoDB, PostgreSQL & Prisma**
+- 🔐 Build secure auth: **NextAuth, Google login, rate limiting, role-based access**
+- 🐳 Deploy and manage apps using **Docker & Vercel**
+- 🤖 Integrate AI features (**LLM APIs, RAG, streaming chat**) into web applications
 - ✍️ Write clean, maintainable & reusable code
-- 🤖 Integrate AI features into web applications
 
 ---
 
@@ -52,14 +54,14 @@ I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** fro
 
 **Backend & Database:**
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,redis" />
 </div>
 
 <br>
 
 **Tools & DevOps:**
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws,vercel,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,postman" />
 </div>
 
 ---
@@ -94,6 +96,7 @@ I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** fro
   <a href="https://www.linkedin.com/in/hammadgul-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hammadgul140413@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/hammadgul-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://hammadgul-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 ---
