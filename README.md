@@ -1,14 +1,14 @@
 <h1 align="center">Hi there, I'm Hammad Gul <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=C8BE25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;MERN+Stack+Developer;React+js+Developer;Software+Engineer" alt="Typing Effect" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=C8BE25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;MERN+Stack+Developer;Software+Engineer" alt="Typing Effect" />
 </p>
 
 ---
 
  ## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30px"> About Me
 
-<img align="right" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGNwcGpyZHFxeXB3d2toemRjanhzdTF3aTFiOGo5c25ocWR2eDVpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" width="380px">
+<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3R5OHFqdXJ6OGtxeGpzanVuNHZtNWVlZ3E1anRzcjd0d3RsdXlzaiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" width="380px">
 
 I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** from **Pakistan**, focused on building **scalable, real-world web applications** using modern technologies like **Next.js, TypeScript and PostgreSQL**.
 
