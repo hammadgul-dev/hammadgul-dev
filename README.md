@@ -8,7 +8,7 @@
 
  ## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30px"> About Me
 
-<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG01anBlOTZ3aXh0cTZuM2U4djB2aGZ0dGZuY3R3OW02NHN0dmJoOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif" width="350px">
+<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG01anBlOTZ3aXh0cTZuM2U4djB2aGZ0dGZuY3R3OW02NHN0dmJoOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif" width="400px">
 
 I am **Hammad Gul**, a **Full Stack Developer** and **MERN Stack Developer** from **Pakistan**, focused on building **scalable, real-world web applications** using modern technologies like **Next.js, TypeScript and PostgreSQL**.
 
